@@ -5,8 +5,8 @@
 Проект использует следующий стек:
 
 **Моды Minecraft:**
-- **(ComputerCraft: Tweaked)[https://modrinth.com/mod/cc-tweaked]** — программирование Lua в игре
-- **(Campfire Director)[https://www.curseforge.com/minecraft/mc-mods/campfire-director/files/all]** — съёмка конструкций для отчётов
+- (**ComputerCraft: Tweaked**)[https://modrinth.com/mod/cc-tweaked] — программирование Lua в игре
+- (**Campfire Director**)[https://www.curseforge.com/minecraft/mc-mods/campfire-director/files/all] — съёмка конструкций для отчётов
 - Вспомогательные моды для оптимизации самой игры можно использовать по желанию
 
 **Языки программирования:**
