@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "port": 25599,
+  "token": "65578d1e159339d45618eea9d3fc089e3482349dcfcf611c",
+  "ffmpeg": "",
+  "encoder": "",
+  "welcomed": true,
+  "welcomeVersion": 2,
+  "keepRunning": false
+}

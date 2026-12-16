@@ -1,0 +1,16 @@
+{
+  "name": "Primer1.json",
+  "saved_at": "2026-12-14 23:42:52",
+  "version": 2,
+  "supports": {"left": true, "right": true},
+  "segments": [
+    {"id": 1, "length_L": 3, "area": 2, "E": 1, "sigma_max": 1},
+    {"id": 2, "length_L": 2, "area": 3, "E": 1, "sigma_max": 1}
+  ],
+  "forces": {
+    "point": [
+      {"node": 2, "F": 26}
+    ],
+    "distributed": []
+  }
+}

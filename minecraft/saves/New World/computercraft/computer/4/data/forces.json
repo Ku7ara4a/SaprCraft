@@ -1,0 +1,12 @@
+{
+  "axis": "x",
+  "supports": {"left": true, "right": true},
+  "point": [
+    {"node": 3, "F": 3},
+    {"node": 2, "F": -2}
+  ],
+  "distributed": [
+    {"segment": 1, "q": 2},
+    {"segment": 3, "q": 1}
+  ]
+}

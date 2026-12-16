@@ -1,0 +1,39 @@
+{
+  "name": "PROSTAYAZADACHA2.json",
+  "saved_at": "2026-12-01 22:54:05",
+  "version": 2,
+  "supports": {"left": true, "right": true},
+  "segments": [
+    {"id": 1, "length_L": 1, "area": 3, "E": 1, "sigma_max": 1},
+    {"id": 2, "length_L": 2, "area": 2, "E": 1, "sigma_max": 1},
+    {"id": 3, "length_L": 1, "area": 1, "E": 1, "sigma_max": 1}
+  ],
+  "forces": {
+    "point": [
+      {"node": 2, "F": 3},
+      {"node": 3, "F": 1}
+    ],
+    "distributed": []
+  },
+  "nodes": [
+    {"id": 1, "x_L": -2},
+    {"id": 2, "x_L": -1},
+    {"id": 3, "x_L": 1},
+    {"id": 4, "x_L": 2}
+  ],
+  "model": {
+    "meta": {"dof": "axial displacement u per node, along X", "force_sign": "positive = towards +X", "units": "relative (L, A, E, sigma)", "total_length_L": 4},
+    "nodes": [
+      {"id": 1, "x_L": -2, "fixed": true, "F": 0},
+      {"id": 2, "x_L": -1, "fixed": false, "F": 3},
+      {"id": 3, "x_L": 1, "fixed": false, "F": 1},
+      {"id": 4, "x_L": 2, "fixed": true, "F": 0}
+    ],
+    "elements": [
+      {"id": 1, "segment_id": 1, "node_i": 1, "node_j": 2, "length_L": 1, "area": 3, "E": 1, "sigma_max": 1, "k": 3, "q": 0},
+      {"id": 2, "segment_id": 2, "node_i": 2, "node_j": 3, "length_L": 2, "area": 2, "E": 1, "sigma_max": 1, "k": 1, "q": 0},
+      {"id": 3, "segment_id": 3, "node_i": 3, "node_j": 4, "length_L": 1, "area": 1, "E": 1, "sigma_max": 1, "k": 1, "q": 0}
+    ],
+    "equivalent_nodal_loads": [0, 3, 1, 0]
+  }
+}

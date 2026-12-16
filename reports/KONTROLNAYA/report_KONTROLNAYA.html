@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<title>Отчёт — KONTROLNAYA</title>
+<style>
+  body { background:#111; color:#eee; font-family: Consolas, monospace; padding:20px; }
+  table { border-collapse: collapse; margin: 10px 0; }
+  th, td { border:1px solid #444; padding:4px 8px; text-align:right; }
+  th { background:#222; }
+  h1, h2, h3 { color:#f1c40f; }
+</style>
+</head>
+<body>
+<h1>Отчёт по проекту: KONTROLNAYA</h1>
+<p><b>Всего стержней:</b> 3. <b>Превышение допускаемого напряжения:</b> <span style='color:#ff6b6b'>2</span>. <b>Близко к пределу:</b> <span style='color:#f1c40f'>0</span>.</p>
+<h2>Визуализация конструкции (Minecraft)</h2><img src="report_screenshot.png" style="max-width:100%;border:1px solid #444;"/>
+<h2>Таблица по стержням</h2>
+<table>
+<tr>
+  <th>id</th><th>L</th><th>A</th><th>E</th><th>σ_max</th>
+  <th>N_left</th><th>N_right</th><th>σ_left</th><th>σ_right</th><th>status</th>
+</tr>
+<tr style="background:#3a0f0f"><td>1</td><td>2.000</td><td>1.000</td><td>1.000</td><td>1.0000</td><td>3.538</td><td>-0.462</td><td>3.5385</td><td>-0.4615</td><td>over</td></tr>
+<tr style="background:"><td>2</td><td>2.000</td><td>2.000</td><td>1.000</td><td>1.0000</td><td>1.538</td><td>1.538</td><td>0.7692</td><td>0.7692</td><td>ok</td></tr>
+<tr style="background:#3a0f0f"><td>3</td><td>4.000</td><td>3.000</td><td>1.000</td><td>1.0000</td><td>-1.462</td><td>-5.462</td><td>-0.4872</td><td>-1.8205</td><td>over</td></tr>
+</table>
+<h2>Графики</h2>
+<h3>N(x)</h3><img src="report_KONTROLNAYA_N.png" style="max-width:100%;border:1px solid #444;"/>
+<h3>U(x)</h3><img src="report_KONTROLNAYA_U.png" style="max-width:100%;border:1px solid #444;"/>
+<h3>σ(x)</h3><img src="report_KONTROLNAYA_S.png" style="max-width:100%;border:1px solid #444;"/>
+<h2>Значения N(x), U(x), σ(x) по стержням (шаг 0.5)</h2>
+<h3>Стержень 1 (L = 2.000)</h3>
+<table>
+<tr><th>x (на стержне)</th><th>x (общая)</th><th>N(x)</th><th>U(x)</th><th>σ(x)</th></tr>
+<tr><td>0.000</td><td>0.000</td><td>3.5385</td><td>0.000000</td><td>3.5385</td></tr>
+<tr><td>0.500</td><td>0.500</td><td>2.5385</td><td>1.519231</td><td>2.5385</td></tr>
+<tr><td>1.000</td><td>1.000</td><td>1.5385</td><td>2.538462</td><td>1.5385</td></tr>
+<tr><td>1.500</td><td>1.500</td><td>0.5385</td><td>3.057692</td><td>0.5385</td></tr>
+<tr><td>2.000</td><td>2.000</td><td>-0.4615</td><td>3.076923</td><td>-0.4615</td></tr>
+</table>
+<h3>Стержень 2 (L = 2.000)</h3>
+<table>
+<tr><th>x (на стержне)</th><th>x (общая)</th><th>N(x)</th><th>U(x)</th><th>σ(x)</th></tr>
+<tr><td>0.000</td><td>2.000</td><td>1.5385</td><td>3.076923</td><td>0.7692</td></tr>
+<tr><td>0.500</td><td>2.500</td><td>1.5385</td><td>3.461538</td><td>0.7692</td></tr>
+<tr><td>1.000</td><td>3.000</td><td>1.5385</td><td>3.846154</td><td>0.7692</td></tr>
+<tr><td>1.500</td><td>3.500</td><td>1.5385</td><td>4.230769</td><td>0.7692</td></tr>
+<tr><td>2.000</td><td>4.000</td><td>1.5385</td><td>4.615385</td><td>0.7692</td></tr>
+</table>
+<h3>Стержень 3 (L = 4.000)</h3>
+<table>
+<tr><th>x (на стержне)</th><th>x (общая)</th><th>N(x)</th><th>U(x)</th><th>σ(x)</th></tr>
+<tr><td>0.000</td><td>4.000</td><td>-1.4615</td><td>4.615385</td><td>-0.4872</td></tr>
+<tr><td>0.500</td><td>4.500</td><td>-1.9615</td><td>4.330128</td><td>-0.6538</td></tr>
+<tr><td>1.000</td><td>5.000</td><td>-2.4615</td><td>3.961538</td><td>-0.8205</td></tr>
+<tr><td>1.500</td><td>5.500</td><td>-2.9615</td><td>3.509615</td><td>-0.9872</td></tr>
+<tr><td>2.000</td><td>6.000</td><td>-3.4615</td><td>2.974359</td><td>-1.1538</td></tr>
+<tr><td>2.500</td><td>6.500</td><td>-3.9615</td><td>2.355769</td><td>-1.3205</td></tr>
+<tr><td>3.000</td><td>7.000</td><td>-4.4615</td><td>1.653846</td><td>-1.4872</td></tr>
+<tr><td>3.500</td><td>7.500</td><td>-4.9615</td><td>0.868590</td><td>-1.6538</td></tr>
+<tr><td>4.000</td><td>8.000</td><td>-5.4615</td><td>0.000000</td><td>-1.8205</td></tr>
+</table>
+</body>
+</html>

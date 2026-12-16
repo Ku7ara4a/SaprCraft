@@ -1,0 +1,6 @@
+/time set day
+/weather clear
+/time set day
+/weather clear
+/give @p computercraft:computer_command
+/help

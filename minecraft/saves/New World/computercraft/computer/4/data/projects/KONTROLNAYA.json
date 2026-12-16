@@ -1,0 +1,42 @@
+{
+  "name": "KONTROLNAYA.json",
+  "saved_at": "2026-12-14 22:25:15",
+  "version": 2,
+  "supports": {"left": true, "right": true},
+  "segments": [
+    {"id": 1, "length_L": 2, "area": 1, "E": 1, "sigma_max": 1},
+    {"id": 2, "length_L": 2, "area": 2, "E": 1, "sigma_max": 1},
+    {"id": 3, "length_L": 4, "area": 3, "E": 1, "sigma_max": 1}
+  ],
+  "forces": {
+    "point": [
+      {"node": 3, "F": 3},
+      {"node": 2, "F": -2}
+    ],
+    "distributed": [
+      {"segment": 1, "q": 2},
+      {"segment": 3, "q": 1}
+    ]
+  },
+  "nodes": [
+    {"id": 1, "x_L": -4},
+    {"id": 2, "x_L": -2},
+    {"id": 3, "x_L": 0},
+    {"id": 4, "x_L": 4}
+  ],
+  "model": {
+    "meta": {"dof": "axial displacement u per node, along X", "force_sign": "positive = towards +X", "units": "relative (L, A, E, sigma)", "total_length_L": 8},
+    "nodes": [
+      {"id": 1, "x_L": -4, "fixed": true, "F": 0},
+      {"id": 2, "x_L": -2, "fixed": false, "F": -2},
+      {"id": 3, "x_L": 0, "fixed": false, "F": 3},
+      {"id": 4, "x_L": 4, "fixed": true, "F": 0}
+    ],
+    "elements": [
+      {"id": 1, "segment_id": 1, "node_i": 1, "node_j": 2, "length_L": 2, "area": 1, "E": 1, "sigma_max": 1, "k": 0.5, "q": 2},
+      {"id": 2, "segment_id": 2, "node_i": 2, "node_j": 3, "length_L": 2, "area": 2, "E": 1, "sigma_max": 1, "k": 1, "q": 0},
+      {"id": 3, "segment_id": 3, "node_i": 3, "node_j": 4, "length_L": 4, "area": 3, "E": 1, "sigma_max": 1, "k": 0.75, "q": 1}
+    ],
+    "equivalent_nodal_loads": [2, 0, 5, 2]
+  }
+}
