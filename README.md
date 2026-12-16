@@ -5,9 +5,15 @@
 Проект использует следующий стек:
 
 **Моды Minecraft:**
-- (**ComputerCraft: Tweaked**)[https://modrinth.com/mod/cc-tweaked] — программирование Lua в игре
-- (**Campfire Director**)[https://www.curseforge.com/minecraft/mc-mods/campfire-director/files/all] — съёмка конструкций для отчётов
-- Вспомогательные моды для оптимизации самой игры можно использовать по желанию
+- [ComputerCraft: Tweaked](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked) — программирование Lua в игре
+- [Campfire Director](https://www.curseforge.com/minecraft/mc-mods/campfire-director/files/all) — съёмка конструкций для отчётов
+- [Sodium](https://modrinth.com/mod/sodium) — оптимизация рендеринга (FPS)
+- [Direct GPU](https://www.curseforge.com/minecraft/mc-mods/direct-gpu) — ускорение вычислений на GPU
+- [WorldEdit](https://www.curseforge.com/minecraft/mc-mods/world-edit-forge) — редактор блоков (строительство)
+- [Universal Keyboard](https://www.curseforge.com/minecraft/mc-mods/universal-keyboard) — клавиатура для компьютеров
+
+**Лаунчер:**
+- [Prism Launcher](https://prismlauncher.org/) — запуск Minecraft инстансов
 
 **Языки программирования:**
 - **Python** — основной код сервера и расчётов (работал напрямую)
