@@ -1,4 +1,4 @@
--- plot_results.lua (Create report + dist + wait built + POST /screenshot + busy timer)
+-- plot_results.lua (Create report + dist + step + wait built + POST /screenshot + busy timer)
 local state = {
     data = nil,
     projectSigmaMax = {},
@@ -833,9 +833,13 @@ local function totalLengthOfData()
     return t
 end
 
-local function takeScreenshot(dist, project)
+local function takeScreenshot(dist, project, step)
     if not http then return false, "HTTP disabled" end
-    local body = textutils.serializeJSON({dist = dist or 212, project = project or "project.json"})
+    local body = textutils.serializeJSON({
+        dist = dist or 212,
+        project = project or "project.json",
+        step = step or state.step or 0.5,
+    })
     local resp, err = http.post(SCREENSHOT_URL, body, {["Content-Type"] = "application/json"})
     if not resp then return false, tostring(err) end
     local code = resp.getResponseCode and resp.getResponseCode() or 0
@@ -897,7 +901,7 @@ local function main()
                     state.pendingScreenshot = nil
                     state.reportStatus = "Taking screenshot..."
                     drawAll()
-                    local sok, smsg = takeScreenshot(p.dist, p.project)
+                    local sok, smsg = takeScreenshot(p.dist, p.project, p.step)
                     if sok then
                         state.reportStatus = "Screenshot OK: " .. smsg
                     else
@@ -960,7 +964,7 @@ local function main()
                         else
                             local totalL = totalLengthOfData()
                             local dist = cameraDistanceForLength(totalL)
-                            state.pendingScreenshot = {dist = dist, project = proj}
+                            state.pendingScreenshot = {dist = dist, project = proj, step = state.step}
                             startBusy(10, string.format("Building %s (L=%.1f, dist=%d)...", proj, totalL, dist))
                         end
                     elseif my >= 10 and my <= 11 and mx >= 24 and mx <= 38 then
