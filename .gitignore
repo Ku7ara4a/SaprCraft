@@ -1,4 +1,16 @@
-*.log
-*.tmp
+# Minecraft logs (logs, telemetry)
+minecraft/logs/*.log.gz
+minecraft/logs/telemetry/*.json.gz
+minecraft/logs/*.gz
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Thumbs.db and macOS artifacts
 .DS_Store
 Thumbs.db
+
+# Temporary files
+*.tmp
