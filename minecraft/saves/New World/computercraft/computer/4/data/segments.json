@@ -1,18 +1,16 @@
 {
   "meta": {
-    "total_length_L": 8,
+    "total_length_L": 2,
     "blocks_per_L": 30,
     "center": [0, 250, 0]
   },
   "segments": [
-    {"id": 1, "length_L": 2, "area": 1, "E": 1, "sigma_max": 1},
-    {"id": 2, "length_L": 2, "area": 2, "E": 1, "sigma_max": 1},
-    {"id": 3, "length_L": 4, "area": 3, "E": 1, "sigma_max": 1}
+    {"id": 1, "length_L": 1, "area": 1, "E": 1, "sigma_max": 1},
+    {"id": 2, "length_L": 1, "area": 1, "E": 1, "sigma_max": 1}
   ],
   "nodes": [
-    {"id": 1, "x_L": -4},
-    {"id": 2, "x_L": -2},
-    {"id": 3, "x_L": 0},
-    {"id": 4, "x_L": 4}
+    {"id": 1, "x_L": -1},
+    {"id": 2, "x_L": 0},
+    {"id": 3, "x_L": 1}
   ]
 }

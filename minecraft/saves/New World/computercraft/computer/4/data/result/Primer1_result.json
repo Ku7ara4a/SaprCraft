@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "displacements": [
+    0.0,
+    12.0,
+    0.0
+  ],
+  "internal_forces": [
+    {
+      "id": 1,
+      "L": 3,
+      "A": 2,
+      "E": 1,
+      "q": 0,
+      "sigma_max": 1.0,
+      "N_left": 8.0,
+      "N_right": 8.0,
+      "sigma_left": 4.0,
+      "sigma_right": 4.0
+    },
+    {
+      "id": 2,
+      "L": 2,
+      "A": 3,
+      "E": 1,
+      "q": 0,
+      "sigma_max": 1.0,
+      "N_left": -18.0,
+      "N_right": -18.0,
+      "sigma_left": -6.0,
+      "sigma_right": -6.0
+    }
+  ]
+}
